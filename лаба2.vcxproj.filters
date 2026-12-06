@@ -21,9 +21,15 @@
     <ClCompile Include="Document.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="Source.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Document.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="ExamCertificate.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
   </ItemGroup>
